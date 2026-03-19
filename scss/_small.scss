@@ -1,0 +1,261 @@
+/* Prevent adjustments of font size after orientation changes in IE on Windows Phone and in iOS.  */
+html {
+    -webkit-text-size-adjust: 100%;
+    -ms-text-size-adjust: 100%;
+}
+
+/*  Apply a natural box layout model to all elements  */
+* {
+    -moz-box-sizing: border-box;
+    -webkit-box-sizing: border-box;
+    box-sizing: border-box;
+}
+
+// end all elements
+
+
+/* --------------------------- BODY --------------------------- */
+body {
+    font-family: $defaultFont;
+    font-weight: $lightWeight;
+    min-width: 320px;
+    display: grid;
+}
+
+
+/* --------------------------- HEADER --------------------------- */
+#headerWrapper {
+    border-bottom: 1px solid $navy;
+}
+
+header {
+    display: grid;
+    grid-template-columns: 50px auto 44px;
+    column-gap: $gutter;
+    align-items: center;
+    padding: .5rem $gutter;
+
+    span {
+        font-family: $font-title;
+        font-size: 1.6rem;
+        font-weight: $lightWeight;
+        color: $navy;
+    }
+}
+
+// end header
+
+
+/* --------------------------- NAVIGATION STUFF GOES HERE --------------------------- */
+
+div#navWrapper {
+    grid-row-start: 4;
+    background-color: $blue;
+}
+
+#top a,
+#navlinks>a {
+    display: block;
+    text-align: right;
+    font-size: 1.6rem;
+    height: 44px;
+    text-decoration: none;
+    color: white;
+}
+
+#top a {
+    font-size: 2rem;
+    color: $blue;
+}
+
+#navlinks>a {
+    padding: 15px 13px 0 0;
+    color: white;
+    background-color: $darkBlue;
+}
+
+nav {
+    height: 100vh;
+    background-color: $blue;
+
+    ul {
+        list-style-type: none;
+        margin: 0;
+        padding: 0;
+        background-color: $blue;
+    }
+}
+
+li a {
+    display: block;
+    color: white;
+    padding: .9rem 2vw;
+    text-decoration: none;
+    text-align: center;
+    border-bottom: 1px solid $lightBlue;
+    background-color: $blue;
+}
+
+li a:hover {
+    background-color: $lightBlue;
+    color: $navy;
+}
+
+li.active a {
+    background-color: $gold;
+    color: white;
+}
+
+
+/* --------------------------- MAIN --------------------------- */
+main {
+    h1 {
+        padding: 1rem $gutter .5rem $gutter;
+        font-size: 1.5rem;
+        color: $navy;
+        font-weight: $lightWeight
+    }
+
+    p {
+        padding: .5rem $gutter;
+        color: $navy;
+    }
+}
+
+// end main
+
+/* --------------------------- FORM --------------------------- */
+.my-form {
+    padding: 0 $gutter 1rem $gutter;
+
+    fieldset {
+        border: 1px solid $darkBlue;
+        border-radius: 10px;
+        margin-bottom: 1.5rem;
+        padding: 1rem;
+        background-color: white;
+    }
+
+    legend {
+        color: $blue;
+        font-weight: $mediumWeight;
+        padding: 0 .5rem;
+    }
+
+    label {
+        display: block;
+        margin-bottom: 1rem;
+        color: $navy;
+        font-weight: $lightWeight;
+    }
+
+    p {
+        margin: .5rem 0 1.25rem 0;
+        color: $blue;
+        font-weight: $mediumWeight;
+    }
+
+    input[type="text"],
+    input[type="email"],
+    input[type="tel"],
+    input[type="date"],
+    input[type="password"],
+    select {
+        display: block;
+        width: 100%;
+        margin-top: .35rem;
+        padding: .7rem;
+        border: 1px solid $lightBlue;
+        border-radius: 8px;
+        box-sizing: border-box;
+        font-family: $defaultFont;
+        font-weight: $lightWeight;
+        color: $navy;
+        background-color: white;
+    }
+
+    input[type="text"]:focus,
+    input[type="email"]:focus,
+    input[type="tel"]:focus,
+    input[type="date"]:focus,
+    input[type="password"]:focus,
+    select:focus {
+        outline: none;
+        border: 2px solid $blue;
+    }
+
+    input[type="radio"],
+    input[type="checkbox"] {
+        margin-right: .5rem;
+        accent-color: $gold;
+    }
+
+    input[name="username"],
+    input[type="password"] {
+        display: block;
+        width: 250px;
+        margin-top: .35rem;
+        padding: .7rem;
+        border: 1px solid $lightBlue;
+        border-radius: 8px;
+        box-sizing: border-box;
+        font-family: $defaultFont;
+        font-weight: $lightWeight;
+        color: $navy;
+        background-color: white;
+    }
+
+    input[name="username"]:focus,
+    input[type="password"]:focus {
+        outline: none;
+        border: 2px solid $blue;
+    }
+}
+
+.submitBtn {
+    background-color: $gold;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    padding: .8rem 1.5rem;
+    font-family: $defaultFont;
+    font-weight: $mediumWeight;
+    cursor: pointer;
+    margin-bottom: 2rem;
+}
+
+.submitBtn:hover {
+    background-color: $blue;
+}
+
+
+// end form
+
+
+
+/* --------------------------- FOOTER --------------------------- */
+#footerWrapper {
+    background-color: $navy;
+}
+
+// end footer wrapper
+
+footer {
+    font-size: .85rem;
+    padding: 1rem $gutter;
+    color: white;
+    text-align: center;
+    line-height: $leading;
+
+    a {
+        color: $lightBlue;
+        text-decoration: none;
+    }
+
+    a:hover {
+        color: $gold;
+        text-decoration: underline;
+    }
+}
+
+// end footer

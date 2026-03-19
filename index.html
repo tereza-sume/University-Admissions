@@ -1,0 +1,164 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <title>Blue University</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="stylesheet" type="text/css" media="screen" href="css/styles.min.css">
+
+    <!-- Google Font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Spline+Sans:wght@300;500&display=swap" rel="stylesheet">
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" href="images/favicon.png">
+
+
+</head>
+
+<body>
+    <div id="headerWrapper">
+        <header id="top">
+            <img src="images/logo@1x.png" alt="logo">
+            <span>Blue University</span>
+            <a href="#navlinks">&#9776;</a>
+        </header>
+    </div><!-- end header wrapper -->
+
+
+
+    <div id="navWrapper">
+        <nav id="navlinks">
+            <a href="#top">&#10005;</a>
+            <ul>
+                <li><a href="#">Academics</a></li>
+                <li><a href="#">Campus Life</a></li>
+                <li class="active"><a href="#">Admissions</a></li>
+                <li><a href="#">About</a></li>
+                <li><a href="#">Contact</a></li>
+            </ul>
+        </nav>
+    </div> <!-- end nav wrapper -->
+
+    <div id="mainWrapper">
+        <main>
+            <h1>Application Form</h1>
+            <p>Please fill out the form below to apply for admission.</p>
+
+            <form action="thanks.html" method="GET" class="my-form" autocomplete="on">
+                <fieldset>
+                    <legend>Personal Information</legend>
+                    <label>First Name:<input type="text" name="first-name" autocomplete="given-name" placeholder="Jane"
+                            required title="Enter your first name"></label>
+                    <label>Last Name:<input type="text" name="last-name" autocomplete="family-name" placeholder="Doe"
+                            required title="Enter your last name"></label>
+                    <label>Email:<input type="email" name="email" autocomplete="email"
+                            placeholder="jane.doe@example.com" required title="Enter your email"></label>
+                    <label>Phone:<input type="tel" name="phone" autocomplete="tel" placeholder="(123) 456-7890" required
+                            title="Enter your phone number"></label>
+                    <label>Address:<input type="text" name="address" autocomplete="street-address"
+                            placeholder="123 Main St" required title="Enter your address"></label>
+                    <label>City:<input type="text" name="city" autocomplete="address-level2" placeholder="Anytown"
+                            required title="Enter your city"></label>
+                    <label>State:<input type="text" name="state" autocomplete="address-level1" placeholder="CA" required
+                            title="Enter your state"></label>
+                    <label>Zip Code:<input type="text" name="zip" autocomplete="postal-code" placeholder="12345"
+                            required title="Enter your zip code">
+                    </label>
+                </fieldset>
+
+                <fieldset>
+                    <legend>Communication Preferences</legend>
+                    <label>
+                        <input type="radio" name="contact-method" value="email" required>
+                        Email
+                    </label>
+                    <label>
+                        <input type="radio" name="contact-method" value="phone" required>
+                        Phone
+                    </label>
+                    <label>
+                        <input type="radio" name="contact-method" value="text" required>
+                        Text Message
+                    </label>
+                </fieldset>
+
+                <fieldset>
+                    <legend>Education Information</legend>
+                    <label>
+                        <label>
+                            Previous School
+                            <select name="previous-school" required>
+                                <option value="">Please Select</option>
+                                <option value="cyprus-high-school">Cyprus High School</option>
+                                <option value="granger-high-school">Granger High School</option>
+                                <option value="hunter-high-school">Hunter High School</option>
+                                <option value="kearns-high-school">Kearns High School</option>
+                                <option value="taylorsville-high-school">Taylorsville High School</option>
+                                <option value="other">Other</option>
+                            </select>
+                        </label>
+                    </label>
+                    <label>High School Graduation Date:
+                        <input type="date" name="high-school-graduation">
+                    </label>
+
+                    <p>Education Completed</p>
+                    <label>
+                        <input type="checkbox" name="education-completed" value="high-school">
+                        High School Diploma
+                    </label>
+                    <label>
+                        <input type="checkbox" name="education-completed" value="associates">
+                        Associate's Degree
+                    </label>
+                    <label>
+                        <input type="checkbox" name="education-completed" value="bachelors">
+                        Bachelor's Degree
+                    </label>
+                    <label>
+                        <input type="checkbox" name="education-completed" value="masters">
+                        Master's Degree
+                    </label>
+                    <label>
+                        <input type="checkbox" name="education-completed" value="doctorate">
+                        Doctorate
+                    </label>
+                </fieldset>
+
+                <fieldset>
+                    <legend>Account Information</legend>
+
+                    <label>
+                        Username
+                        <input type="text" name="username" pattern="[A-Za-z]{5,10}"
+                            title="Username must be 5 to 10 letters only">
+                    </label>
+
+                    <label>
+                        Password
+                        <input type="password" name="password" minlength="6">
+                    </label>
+                </fieldset>
+
+                <button type="submit" class="submitBtn">Submit Application</button>
+            </form>
+
+        </main>
+    </div><!-- end main wrapper -->
+
+    <div id="footerWrapper">
+        <footer>
+            <p class="legal">Copyright &copy; <span id="year">x</span> &bull; Blue University. All rights reserved.
+                <a href="#">Privacy Policy</a> | <a href="#">Terms of Use</a>
+            </p>
+        </footer>
+    </div> <!-- end footer wrapper -->
+
+    <script src="js/scripts.js" type="module"></script>
+
+</body>
+
+</html>
